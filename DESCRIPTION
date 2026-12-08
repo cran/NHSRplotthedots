@@ -1,7 +1,7 @@
 Package: NHSRplotthedots
 Type: Package
 Title: Draw XmR Charts for NHS 'Making Data Count' Programme
-Version: 0.2.2
+Version: 0.2.3
 Authors@R: c(
         person("Tom", "Smith", ,"thomas.smith103@nhs.net", c("cre", "aut")),
         person("Christopher", "Reading", ,"christopher.reading1@nhs.net", "aut"),
@@ -22,8 +22,8 @@ BugReports: https://github.com/nhs-r-community/NHSRplotthedots/issues
 License: MIT + file LICENSE
 Encoding: UTF-8
 RoxygenNote: 7.3.3
-Imports: assertthat, base64enc, crayon, dplyr, ggplot2, grid, magrittr,
-        plotly, rlang, rsvg, scales, stringr, tidyselect (>= 1.2.0)
+Imports: assertthat, base64enc, crayon, dplyr, ggplot2, grid, plotly,
+        rlang, rsvg, scales, stringr, tidyselect (>= 1.2.0)
 Suggests: covr, cyclocomp, hexSticker, knitr, lintr (>= 3.0.0),
         mockery, NHSRdatasets, pillar, rmarkdown, spelling, testthat
         (>= 3.0.0), tibble, utils, withr
@@ -32,7 +32,7 @@ VignetteBuilder: knitr
 Config/testthat/edition: 3
 Language: en-GB
 NeedsCompilation: no
-Packaged: 2025-09-26 16:09:33 UTC; Tom Smith
+Packaged: 2026-12-07 21:29:58 UTC; Tom Smith
 Author: Tom Smith [cre, aut],
   Christopher Reading [aut],
   Simon Wellesley-Miller [aut],
@@ -44,4 +44,4 @@ Author: Tom Smith [cre, aut],
   Fran Barton [aut] (ORCID: <https://orcid.org/0000-0002-5650-1176>),
   NHS-R community [cph]
 Repository: CRAN
-Date/Publication: 2025-09-29 11:00:02 UTC
+Date/Publication: 2026-12-08 08:30:18 UTC

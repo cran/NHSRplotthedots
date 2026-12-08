@@ -14,8 +14,8 @@ library(scales)
 
 data("ae_attendances")
 
-ae_attendances %>%
-  filter(org_code == "RRK", type == 1) %>%
+ae_attendances |>
+  filter(org_code == "RRK", type == 1) |>
   ggplot(aes(x = period, y = breaches)) +
   geom_point() +
   geom_line() +
@@ -25,7 +25,7 @@ ae_attendances %>%
   theme_minimal()
 
 ## ----stableperiod-------------------------------------------------------------
-stable_set <- ae_attendances %>%
+stable_set <- ae_attendances |>
   filter(
     org_code == "RRK",
     type == 1,
@@ -40,7 +40,7 @@ ptd_spc(
 )
 
 ## ----changepoint--------------------------------------------------------------
-change_set <- ae_attendances %>%
+change_set <- ae_attendances |>
   filter(org_code == "RRK", type == 1)
 
 ptd_spc(change_set,
@@ -51,7 +51,7 @@ ptd_spc(change_set,
 )
 
 ## ----facetvignette------------------------------------------------------------
-facet_set <- ae_attendances %>%
+facet_set <- ae_attendances |>
   filter(
     org_code %in% c("RRK", "RJC", "RJ7", "R1K", "R1H", "RQM"),
     type == 1,
@@ -64,11 +64,11 @@ ptd_spc(
   date_field = period,
   facet_field = org_code,
   improvement_direction = "decrease"
-) %>%
+) |>
   plot(fixed_y_axis_multiple = FALSE, x_axis_breaks = "3 months")
 
 ## ----facetvignette2-----------------------------------------------------------
-facet_set <- ae_attendances %>%
+facet_set <- ae_attendances |>
   filter(
     org_code %in% c("RRK", "RJC", "RJ7", "R1K", "R1H", "RQM"),
     type == 1,
@@ -81,7 +81,7 @@ ptd_spc(
   date_field = period,
   facet_field = org_code,
   improvement_direction = "decrease"
-) %>%
+) |>
   plot(
     fixed_y_axis_multiple = FALSE,
     x_axis_breaks = "3 months",
@@ -90,7 +90,7 @@ ptd_spc(
   )
 
 ## ----facetvignette3-----------------------------------------------------------
-facet_set <- ae_attendances %>%
+facet_set <- ae_attendances |>
   filter(
     org_code %in% c("RRK", "RJC", "RJ7", "R1K", "R1H", "RQM"),
     type == 1,
@@ -103,7 +103,7 @@ a <- ptd_spc(
   date_field = period,
   facet_field = org_code,
   improvement_direction = "decrease"
-) %>%
+) |>
   plot(
     fixed_y_axis_multiple = FALSE,
     x_axis_breaks = "3 months",
@@ -120,7 +120,7 @@ a + theme(axis.text.x = element_text(size = 6, angle = 45))
 #   date_field = period,
 #   facet_field = org_code,
 #   improvement_direction = "decrease"
-# ) %>%
+# ) |>
 #   ptd_create_plotly(
 #     fixed_y_axis_multiple = FALSE,
 #     x_axis_breaks = "3 months",
